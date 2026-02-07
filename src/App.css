@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f0f1a;
+  color: #eee;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  text-align: center;
+  padding: 48px 20px 32px;
+}
+
+.app-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 0;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.app-subtitle {
+  color: #888;
+  margin: 8px 0 28px;
+  font-size: 1.1rem;
+}
+
+.app-main {
+  flex: 1;
+  padding: 0 20px 40px;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+  font-size: 0.8rem;
+  border-top: 1px solid #1a1a2e;
+}
+
+.app-footer a {
+  color: #6366f1;
+  text-decoration: none;
+}
+
+.app-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Setup screen */
+.app-setup {
+  max-width: 500px;
+  margin: 80px auto;
+  text-align: center;
+  padding: 40px;
+  background: #1a1a2e;
+  border-radius: 16px;
+  border: 1px solid #333;
+}
+
+.app-setup h1 {
+  color: #f59e0b;
+  margin-top: 0;
+}
+
+.app-setup code {
+  background: #2a2a3a;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #a5b4fc;
+}
+
+.app-setup pre {
+  background: #2a2a3a;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #a5b4fc;
+  text-align: left;
+  overflow-x: auto;
+}
+
+.app-setup a {
+  color: #6366f1;
+}
